@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Activity 8: Programming with Sensors</title>
+    <link rel="stylesheet" href="./project.css">
+</head>
+<body>
+
+    <!-- Header and Navigation Section -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="./index.html" class="active">Home</a>
+        </nav>
+    </header>
+
+    <!-- Project Information -->
+    <div class="proj-container">
+
+        <h2 class='proj-header'>Activity 8: Programming with Sensors</h2>
+
+        <div class="proj-img-container">
+            <img src="./images/programming%201.png" alt="Programming with Sensors, first view">
+        </div>
+
+        <div class="proj-img-container">
+            <img src="./images/programming%202.png" alt="Programming with Sensors, second view">
+        </div>
+
+        <div class="proj-img-container">
+            <img src="./images/programming%203.png" alt="Programming with Sensors, third view">
+        </div>
+
+        <div class="proj-desc">
+            <div class="proj-section">
+                <h3 class="section-header">Question</h3>
+                <p>The task here was to use AI to help you write code to "read input and control output (motor)" for our astronaut tools.</p>
+            </div>
+            <div class="proj-section">
+                <h3 class="section-header">Process</h3>
+                <p>The input I chose was the force sensor, with the goal of distinguishing a double click from a single click. We created a check timer to see whether the force sensor was pressed again after the first press. If it was, the input registered as a double click. If it was a single press and hold, it registered as a single click. Initially, the motor turned slightly clockwise every time the force sensor was pressed, regardless of whether the input was a single or double click. The single click within a double click was being misregistered, causing this issue. We fixed it by adding a slight delay to the motor activation, which helped resolve the issue.</p>
+            </div>
+            <div class="proj-section">
+                <h3 class="section-header">Result</h3>
+                <p>The final result is the code shown above, with different inputs and timings for double and single clicks. This sensor-and-motor mechanism can now be implemented in the astronaut tools project.</p>
+            </div>
+        </div>
+
+    </div>
+    <!-- End Project Information -->
+
+</body>
+</html>
