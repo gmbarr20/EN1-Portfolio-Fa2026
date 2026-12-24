@@ -135,6 +135,10 @@ pre code, pre code {
     border-radius: var(--radius);
 }
 
+.project15-gallery img {
+    height: 336px;
+}
+
 /* Optional block: an embedded video (e.g. YouTube). The padding-top  */
 /* trick keeps a 16:9 shape at any screen width — do not set a fixed  */
 /* pixel height on the iframe itself.                                  */
@@ -186,5 +190,9 @@ pre code, pre code {
 
     .proj-gallery img {
         height: 120px;
+    }
+
+    .project15-gallery img {
+        height: 269px;
     }
 }
